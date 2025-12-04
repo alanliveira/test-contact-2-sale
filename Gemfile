@@ -72,7 +72,7 @@ end
 
 group :test do
   # Simple one-liner tests for common Rails functionality
-  gem "shoulda-matchers", "~> 6.0"
+  gem "shoulda-matchers", "~> 7.0"
 
   # Code coverage for Ruby with a powerful configuration library and automatic merging of coverage across test suites
   gem "simplecov", require: false
