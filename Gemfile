@@ -40,7 +40,7 @@ gem "bootsnap", require: false
 gem "thruster", require: false
 
 # Simple, efficient background processing for Ruby
-gem "sidekiq", "~> 8.0"
+gem "sidekiq", "~> 8.1"
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "image_processing", "~> 1.2"
